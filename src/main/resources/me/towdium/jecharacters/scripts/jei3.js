@@ -17,7 +17,7 @@ function initializeCoreMod() {
                 'type': 'METHOD',
                 'class': 'mezz.jei.gui.ingredients.IngredientFilter',
                 'methodName': 'parseSearchTokens',
-                'methodDesc': '(Ljava/lang/String;)Lmezz/jei/ingredients/IngredientFilter$SearchTokens;'
+                'methodDesc': '(Ljava/lang/String;)Lmezz/jei/gui/ingredients/IngredientFilter$SearchTokens;'
             },
             'transformer': transform
         }
@@ -38,5 +38,5 @@ function transform(method) {
             }
         }
     }
-
+    return method;
 }

@@ -1,5 +1,5 @@
 modLoader="javafml"
-loaderVersion="[39,)"
+loaderVersion="[2,)"
 issueTrackerURL="https://github.com/Towdium/JustEnoughCharacters/issues"
 license="The MIT License (MIT)"
 
@@ -11,3 +11,17 @@ displayURL="https://github.com/Towdium/JustEnoughCharacters"
 credits="Thanks to TartaricAcid, 3TUSK, Seraph_JACK, Snownee and many people for their efforts for development of the Chinese modding community."
 authors="Towdium, yzl210, Death-123, vfyjxf_"
 description="Pinyin search for JEI and more."
+
+[[dependencies.jecharacters]]
+    modId="neoforge"
+    type="required"
+    versionRange="[20.4,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.jecharacters]]
+    modId="minecraft"
+    type="required"
+    versionRange="[1.20.4,1.20.5)"
+    ordering="NONE"
+    side="BOTH"
